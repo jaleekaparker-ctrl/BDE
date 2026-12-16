@@ -1,4 +1,6 @@
- 
+# Borland Database Engine (BDE) Windows 11 Fix
+
+## BDE 5.2.0.2 – Delphi, Paradox and Database Desktop 7 
 
 BDE_Setup.exe
 Borland Database Engine 5.2.0.2, corrected
